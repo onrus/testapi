@@ -1,0 +1,25 @@
+GET http://localhost:3000/subscribers
+
+###
+GET http://localhost:3000/subscribers/688d202f237293b26cf57e87
+
+
+
+###
+POST http://localhost:3000/subscribers
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "subscribedToChannel": "Tech Channel"
+}
+
+
+###
+DELETE http://localhost:3000/subscribers/688d453c2f87eb6142c0e629
+
+
+###
+//delete all
+DELETE http://localhost:3000/subscribers
